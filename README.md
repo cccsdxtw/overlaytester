@@ -1,6 +1,6 @@
 # OverlayTester
 
-`OverlayTester` 是一個ANDROID 用 Flutter 全螢幕覆蓋工具，用於測試、訊息提示或暫時遮罩整個頁面，方便快速調試 UI、顯示 Loading、Toast 或暫時的 Overlay 元件。
+`OverlayTester` 是一個主要ANDROID 用 Flutter 全螢幕覆蓋工具(ＩＯＳ可能可用 但完全沒有測試/優化)，用於測試、訊息提示或暫時遮罩整個頁面，方便快速調試 UI、顯示 Loading、Toast 或暫時的 Overlay 元件。
 
 ---
 
